@@ -1,0 +1,6 @@
+{
+  "name": "Mas Chalil Quran Learning",
+  "description": "Platform belajar membaca Al-Qur'an bertahap dari dasar huruf Hijaiyah hingga Tajwid, Makharijul Huruf, Mushaf Juz Amma, 20 game edukasi, dan Ustadz AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
